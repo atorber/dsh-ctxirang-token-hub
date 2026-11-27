@@ -38,7 +38,9 @@ DSH 经 OpenAI 兼容协议调用（openai-completions），模型 baseUrl 为 `
 
 ## 安装
 
-在 DSH 会话中使用插件管理器从本地目录安装（`plugin_manager` 的 `install_bundle`，target 传本仓库克隆后的目录路径）。
+**从 GitHub 安装（推荐）**：在任意 DSH 会话里对 AI 说一句话即可 —— 「从 https://github.com/atorber/dsh-ctxirang-token-hub 安装这个插件」；助手会调用插件管理器 `install_bundle`（target 传 `github:atorber/dsh-ctxirang-token-hub`），安装完成后**重启 DSH** 生效。
+
+也可以从本地目录安装：`plugin_manager` 的 `install_bundle`，target 传本仓库克隆后的目录路径。
 
 若以 **pnpm link 方式** 安装（DSH 插件管理器对本地目录即采用 link），依赖不会被复制，需要自备 `@deepseek-ai/schemastery`：
 
