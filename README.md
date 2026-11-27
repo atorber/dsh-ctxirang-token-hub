@@ -2,6 +2,30 @@
 
 将天翼云 **Token Plan 个人版 / 企业版** 接入为 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) 的可选模型。在插件自己的设置页（设置 → **星辰TokenHub**）为每个套餐填入 **APP Key** 并控制是否**启用**，无需任何其他配置。
 
+## 安装
+
+**从 GitHub 安装（推荐）**：在任意 DSH 会话里对 AI 说一句话即可 —— 「从 https://github.com/atorber/dsh-ctxirang-token-hub 安装这个插件」；助手会调用插件管理器 `install_bundle`（target 传 `github:atorber/dsh-ctxirang-token-hub`），安装完成后**重启 DSH** 生效。
+
+也可以从本地目录安装：`plugin_manager` 的 `install_bundle`，target 传本仓库克隆后的目录路径。
+
+若以 **pnpm link 方式** 安装（DSH 插件管理器对本地目录即采用 link），依赖不会被复制，需要自备 `@deepseek-ai/schemastery`：
+
+```bash
+mkdir -p node_modules/@deepseek-ai
+ln -sfn "$DSH_HOME/profiles/<profile>/node_modules/@deepseek-ai/schemastery" \
+  node_modules/@deepseek-ai/schemastery
+```
+
+其余运行时依赖（`@earendil-works/pi-ai`、`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-llm-pi-ai` 等）由宿主在进程内解析，无需安装。
+
+## 使用
+
+1. 重启 DSH 后打开 **设置 → 星辰TokenHub**
+2. 点击「获取 APP Key ↗」前往 [星辰 MaaS Coding Plan](https://ctxirang.ctyun.cn/maas/codingPlan) 开通并获取 APP Key
+3. 填入 APP Key → 勾选启用 → 保存（也可以填 Key 与启用一次保存）
+4. 点击「测试连通性」确认网关可达
+5. 到 **设置 → 模型** 选择 `ctxirang-personal/*` 或 `ctxirang-enterprise/*` 下的模型
+
 ## 功能
 
 - 独立设置页（设置 → 星辰TokenHub）：每个套餐一个区块，只有 **APP Key**（密文、只写不回显）和 **启用开关** 两项配置
@@ -35,30 +59,6 @@ DSH 经 OpenAI 兼容协议调用（openai-completions），模型 baseUrl 为 `
 | `ctyun-smart-router` | 天翼云智能路由 |
 
 个人版与企业版各暴露一份上述模型，模型 id 前缀分别为 `ctxirang-personal/*` 与 `ctxirang-enterprise/*`。
-
-## 安装
-
-**从 GitHub 安装（推荐）**：在任意 DSH 会话里对 AI 说一句话即可 —— 「从 https://github.com/atorber/dsh-ctxirang-token-hub 安装这个插件」；助手会调用插件管理器 `install_bundle`（target 传 `github:atorber/dsh-ctxirang-token-hub`），安装完成后**重启 DSH** 生效。
-
-也可以从本地目录安装：`plugin_manager` 的 `install_bundle`，target 传本仓库克隆后的目录路径。
-
-若以 **pnpm link 方式** 安装（DSH 插件管理器对本地目录即采用 link），依赖不会被复制，需要自备 `@deepseek-ai/schemastery`：
-
-```bash
-mkdir -p node_modules/@deepseek-ai
-ln -sfn "$DSH_HOME/profiles/<profile>/node_modules/@deepseek-ai/schemastery" \
-  node_modules/@deepseek-ai/schemastery
-```
-
-其余运行时依赖（`@earendil-works/pi-ai`、`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-llm-pi-ai` 等）由宿主在进程内解析，无需安装。
-
-## 使用
-
-1. 重启 DSH 后打开 **设置 → 星辰TokenHub**
-2. 点击「获取 APP Key ↗」前往 [星辰 MaaS Coding Plan](https://ctxirang.ctyun.cn/maas/codingPlan) 开通并获取 APP Key
-3. 填入 APP Key → 勾选启用 → 保存（也可以填 Key 与启用一次保存）
-4. 点击「测试连通性」确认网关可达
-5. 到 **设置 → 模型** 选择 `ctxirang-personal/*` 或 `ctxirang-enterprise/*` 下的模型
 
 ## 实现
 
