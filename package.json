@@ -1,0 +1,49 @@
+{
+  "name": "dsh-ctxirang-token-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Token Plan 个人版 / 企业版 as DSH model providers, configured on the plugin's own settings page (APP Key + enable toggle only).",
+  "type": "module",
+  "main": "./host.js",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/dsh-llm-pi-ai": "*",
+    "@earendil-works/pi-ai": ">=1 <2",
+    "react": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "dsh-client-ui-settings",
+        "dsh-client-ui-slots",
+        "dsh-client-ui-settings-plugins",
+        "dsh-client-locale"
+      ]
+    }
+  }
+}

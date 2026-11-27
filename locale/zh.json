@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "星辰TokenHub",
+    "description": "将 Token Plan 个人版 / 企业版接入为 DSH 可选模型。只需在本设置页为每个套餐填入 APP Key 并控制是否启用，无需其他配置。两个套餐均使用网关 https://ai.ctaigw.cn/coding/v1（OpenAI 兼容协议），模型：minimax-m3、kimi-k2.6、glm-5.1、glm-5.2、deepseek-v4-flash-0731-new、deepseek-v4-pro-0813、ctyun-smart-router。"
+  },
+  "settings.ctxirang-token-hub": {
+    "nav.label": "星辰TokenHub",
+    "card.title": "天翼云 Token Plan",
+    "card.hint": "为 DSH 提供 Token Plan 个人版 / 企业版模型。两个套餐共用网关 https://ai.ctaigw.cn/coding/v1（OpenAI 兼容协议），模型经 OpenAI 兼容接口调用。保存后到「设置 → 模型」即可选择对应模型。",
+    "plan.enabled": "启用此套餐",
+    "plan.appKey": "APP Key",
+    "plan.appKey.configured": "已配置（输入新值可更换）",
+    "plan.appKey.empty": "尚未配置 APP Key",
+    "plan.getKey": "获取 APP Key ↗",
+    "plan.needKey": "请先填写 APP Key 才能启用",
+    "plan.needKeyToEnable": "保存已跳过：请先填写 APP Key 才能启用",
+    "plan.models": "提供模型：minimax-m3、kimi-k2.6、glm-5.1、glm-5.2、deepseek-v4-flash-0731-new、deepseek-v4-pro-0813、ctyun-smart-router",
+    "save": "保存",
+    "saving": "保存中…",
+    "saved": "已保存",
+    "nothingToSave": "没有需要保存的修改",
+    "saveFailed": "保存失败：",
+    "loadFailed": "无法读取配置：",
+    "depsWarning": "模型注册未完成：",
+    "status.on": "已启用",
+    "status.off": "未启用"
+  }
+}
