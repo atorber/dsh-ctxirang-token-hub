@@ -4,7 +4,11 @@
 
 ## 安装
 
-**从 GitHub 安装（推荐）**：在任意 DSH 会话里对 AI 说一句话即可 —— 「从 https://github.com/atorber/dsh-ctxirang-token-hub 安装这个插件」；助手会调用插件管理器 `install_bundle`（target 传 `github:atorber/dsh-ctxirang-token-hub`），安装完成后**重启 DSH** 生效。
+**从 GitHub 安装（推荐）**：在任意 DSH 会话里对 AI 说一句话即可，安装完成后**重启 DSH** 生效；助手会调用插件管理器 `install_bundle`（target 传 `github:atorber/dsh-ctxirang-token-hub`）：
+
+```text
+从 https://github.com/atorber/dsh-ctxirang-token-hub 安装这个插件
+```
 
 也可以从本地目录安装：`plugin_manager` 的 `install_bundle`，target 传本仓库克隆后的目录路径。
 
