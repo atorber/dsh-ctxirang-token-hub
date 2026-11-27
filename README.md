@@ -4,11 +4,17 @@
 
 ## 安装
 
-**从 GitHub 安装（推荐）**：在任意 DSH 会话里对 AI 说一句话即可，安装完成后**重启 DSH** 生效；助手会调用插件管理器 `install_bundle`（target 传 `github:atorber/dsh-ctxirang-token-hub`）：
+操作步骤：
+
+**1. 一句话安装插件** —— 在任意 DSH 会话里对 AI 说（助手会调用插件管理器 `install_bundle`，target 传 `github:atorber/dsh-ctxirang-token-hub`），安装完成后**重启 DSH** 生效：
 
 ```text
 从 https://github.com/atorber/dsh-ctxirang-token-hub 安装这个插件
 ```
+
+**2. 进入 设置 → 星辰TokenHub 配置 APP Key** —— 点击「获取 APP Key ↗」前往 [星辰 MaaS Coding Plan](https://ctxirang.ctyun.cn/maas/codingPlan) 开通并获取 APP Key，填入对应套餐（个人版 / 企业版；密文只写不回显）。
+
+**3. 启用** —— 勾选「启用」→ 保存（未填 APP Key 时无法启用）；可选点击「测试连通性」确认网关可达，然后到 **设置 → 模型** 选择 `ctxirang-personal/*` 或 `ctxirang-enterprise/*` 下的模型即可使用。
 
 也可以从本地目录安装：`plugin_manager` 的 `install_bundle`，target 传本仓库克隆后的目录路径。
 
@@ -21,14 +27,6 @@ ln -sfn "$DSH_HOME/profiles/<profile>/node_modules/@deepseek-ai/schemastery" \
 ```
 
 其余运行时依赖（`@earendil-works/pi-ai`、`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-llm-pi-ai` 等）由宿主在进程内解析，无需安装。
-
-## 使用
-
-1. 重启 DSH 后打开 **设置 → 星辰TokenHub**
-2. 点击「获取 APP Key ↗」前往 [星辰 MaaS Coding Plan](https://ctxirang.ctyun.cn/maas/codingPlan) 开通并获取 APP Key
-3. 填入 APP Key → 勾选启用 → 保存（也可以填 Key 与启用一次保存）
-4. 点击「测试连通性」确认网关可达
-5. 到 **设置 → 模型** 选择 `ctxirang-personal/*` 或 `ctxirang-enterprise/*` 下的模型
 
 ## 功能
 
