@@ -2,7 +2,13 @@
   "name": "dsh-ctxirang-token-hub",
   "version": "0.1.0",
   "private": true,
-  "description": "Token Plan 个人版 / 企业版 as DSH model providers, configured on the plugin's own settings page (APP Key + enable toggle only).",
+  "description": "将天翼云星辰 Token Plan（个人版 / 企业版）接入为 DSH 可选模型（仅需配置 APP Key 与启用开关）。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atorber/dsh-ctxirang-token-hub.git"
+  },
+  "homepage": "https://github.com/atorber/dsh-ctxirang-token-hub#readme",
   "type": "module",
   "main": "./host.js",
   "exports": {
@@ -20,7 +26,8 @@
     "locale/en.json",
     "locale/zh.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "dependencies": {
     "@deepseek-ai/schemastery": "3.19.0"
@@ -39,10 +46,9 @@
     "client": {
       "platform": "web",
       "inject": [
-        "dsh-client-ui-settings",
-        "dsh-client-ui-slots",
-        "dsh-client-ui-settings-plugins",
-        "dsh-client-locale"
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
       ]
     }
   }
