@@ -26,12 +26,14 @@ const PLAN_LABELS = {
 /** OpenAI SDK appends `/chat/completions` to this. */
 const GATEWAY_BASE_URL = 'https://ai.ctaigw.cn/coding/v1'
 const MODEL_CATALOG = [
+  { id: 'deepseek-v4.1-flash-1017', name: 'DeepSeek V4.1 Flash (1017)' },
   { id: 'minimax-m3', name: 'MiniMax M3' },
   { id: 'kimi-k2.6', name: 'Kimi K2.6' },
   { id: 'glm-5.1', name: 'GLM 5.1' },
   { id: 'glm-5.2', name: 'GLM 5.2' },
   { id: 'deepseek-v4-flash-0731-new', name: 'DeepSeek V4 Flash (0731)' },
   { id: 'deepseek-v4-pro-0813', name: 'DeepSeek V4 Pro (0813)' },
+  { id: 'glm-5.3', name: 'GLM 5.3' },
   { id: 'ctyun-smart-router', name: '天翼云智能路由 (ctyun-smart-router)' },
 ]
 // Connectivity probe uses the smart router: cheapest sensible "real request" target.

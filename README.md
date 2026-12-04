@@ -52,12 +52,14 @@ DSH 经 OpenAI 兼容协议调用（openai-completions），模型 baseUrl 为 `
 
 | 模型 | 说明 |
 | --- | --- |
+| `deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash (1017) |
 | `minimax-m3` | MiniMax M3 |
 | `kimi-k2.6` | Kimi K2.6 |
 | `glm-5.1` | GLM 5.1 |
 | `glm-5.2` | GLM 5.2 |
 | `deepseek-v4-flash-0731-new` | DeepSeek V4 Flash (0731) |
 | `deepseek-v4-pro-0813` | DeepSeek V4 Pro (0813) |
+| `glm-5.3` | GLM 5.3 |
 | `ctyun-smart-router` | 天翼云智能路由 |
 
 个人版与企业版各暴露一份上述模型，模型 id 前缀分别为 `ctxirang-personal/*` 与 `ctxirang-enterprise/*`。

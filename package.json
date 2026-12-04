@@ -1,6 +1,6 @@
 {
   "name": "dsh-ctxirang-token-hub",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "将天翼云星辰 Token Plan（个人版 / 企业版）接入为 DSH 可选模型（仅需配置 APP Key 与启用开关）。",
   "license": "MIT",

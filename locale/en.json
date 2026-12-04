@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "XingChen TokenHub",
-    "description": "Provides Token Plan Personal / Enterprise as selectable DSH models. Configure an APP Key per plan and toggle each plan on or off on this settings page — no other settings required. Both plans use the gateway https://ai.ctaigw.cn/coding/v1 (OpenAI-compatible) with models: minimax-m3, kimi-k2.6, glm-5.1, glm-5.2, deepseek-v4-flash-0731-new, deepseek-v4-pro-0813, ctyun-smart-router."
+    "description": "Provides Token Plan Personal / Enterprise as selectable DSH models. Configure an APP Key per plan and toggle each plan on or off on this settings page — no other settings required. Both plans use the gateway https://ai.ctaigw.cn/coding/v1 (OpenAI-compatible) with models: deepseek-v4.1-flash-1017, minimax-m3, kimi-k2.6, glm-5.1, glm-5.2, deepseek-v4-flash-0731-new, deepseek-v4-pro-0813, glm-5.3, ctyun-smart-router."
   },
   "settings.ctxirang-token-hub": {
     "nav.label": "XingChen TokenHub",
@@ -23,7 +23,7 @@
     "test.failed": "✗ Connection failed: ",
     "plan.needKey": "Enter an APP Key before enabling",
     "plan.needKeyToEnable": "Save skipped: enter an APP Key before enabling",
-    "plan.models": "Models: minimax-m3, kimi-k2.6, glm-5.1, glm-5.2, deepseek-v4-flash-0731-new, deepseek-v4-pro-0813, ctyun-smart-router",
+    "plan.models": "Models: deepseek-v4.1-flash-1017, minimax-m3, kimi-k2.6, glm-5.1, glm-5.2, deepseek-v4-flash-0731-new, deepseek-v4-pro-0813, glm-5.3, ctyun-smart-router",
     "save": "Save",
     "saving": "Saving…",
     "saved": "Saved",
